@@ -17,29 +17,13 @@ end
 target 'iOSDemo' do
   use_frameworks!
   
-  #TopOn SDK
+  # 海外Topon
   pod 'TPNiOS','6.5.34'
-
-  # DebugUI, recommended for debugging, remove before release
-  pod 'TPNDebugUISDK'
+  pod 'ATMentaGlobalAdapter', :path => './../ATMentaGlobalAdapter.podspec'
   
-  # To reduce Demo's initial pod install time, not all Adapter installations are listed. If you need to test with your own AppID/AppKey, replace with your selected Adapters and run pod install --repo-update
-  
-  # Adapters used in Demo, for more ad platforms visit SDK download center: https://portal.toponad.net/m/sdk/download?type=iOS
-  # TopOn Adx SDK(necessary)
-  pod 'TPNMediationAdxSmartdigimktAdapter','6.5.42.1'
-  pod 'TPNMediationVungleAdapter','7.6.0.1'
-  pod 'TPNMediationAdmobAdapter','12.12.0.0'
-  pod 'TPNMediationMintegralAdapter','7.7.9.0'
-  pod 'TPNMediationYandexAdapter','7.16.1.0'
-   
-  # Third-party analytics SDKs
-#  pod 'AppsFlyerFramework'
-#  pod 'Adjust'
-#  pod 'FirebaseAnalytics'
-
-  # Custom Adapter SDK
+  # 示例
   pod 'MSMobAdSDK/MS','2.7.12.3'
+  pod 'TPNDebugUISDK'
  
  # Third-party libraries for Demo UI
   pod 'Masonry'

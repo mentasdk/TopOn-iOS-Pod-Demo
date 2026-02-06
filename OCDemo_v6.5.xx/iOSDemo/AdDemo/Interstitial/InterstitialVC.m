@@ -21,7 +21,7 @@
 @implementation InterstitialVC
  
 //Placement ID
-#define InterstitialPlacementID @"n67ece79734678"
+#define InterstitialPlacementID @"n68d3bc7e57712"
 
 //Scene ID, optional, can be generated in dashboard. Pass empty string if none
 #define InterstitialSceneID @""

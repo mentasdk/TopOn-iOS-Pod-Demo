@@ -19,7 +19,7 @@
 @implementation BannerVC
 
 //Placement ID
-#define BannerPlacementID @"n67ecedf7904d9"
+#define BannerPlacementID @"n68d3b8e5985d1"
 
 //Scene ID, optional, can be generated in dashboard. Pass empty string if none
 #define BannerSceneID @""

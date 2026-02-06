@@ -28,7 +28,7 @@
 @implementation FeedTemplateVC
 
 //广告位ID
-#define Feed_Native_Express_PlacementID @"n67ee152e18f91"
+#define Feed_Native_Express_PlacementID @"n68d3c3aeb4805"
 
 //场景ID，可选，可在后台生成。没有可传入空字符串
 #define Feed_Native_Express_SceneID @""

@@ -26,7 +26,7 @@
 @implementation SelfRenderVC
 
 // Placement ID
-#define Native_SelfRender_PlacementID @"n67eceed5a282d"
+#define Native_SelfRender_PlacementID @"n68d3c3db5818f"
 
 // Scene ID, optional, can be generated in the dashboard. Pass empty string if not available
 #define Native_SelfRender_SceneID @""

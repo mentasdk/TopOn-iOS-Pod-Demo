@@ -15,16 +15,16 @@ typedef void (^AdManagerInitFinishBlock)(void);
 typedef void (^AdManagerSplashAdLoadBlock)(BOOL isSuccess);
 
 // App ID from the dashboard
-#define kTopOnAppID  @"h67eb68399d31b"
+#define kTopOnAppID  @"h68d369659fbdc"
 
 // App-level AppKey or Account-level AppKey from the dashboard
-#define kTopOnAppKey @"a3983938bf3b5294c7f1a4b6cc67c6368"
+#define kTopOnAppKey @"a16d0b001f83e3001b66658c010d6d252"
 
 // Cold start splash ad timeout duration
 #define FirstAppOpen_Timeout 8
 
 // Cold start splash ad placement ID
-#define FirstAppOpen_PlacementID @"n67eb688a3eeea"
+#define FirstAppOpen_PlacementID @"n68d3697c6f7d0"
 
 @interface AdSDKManager : NSObject
 

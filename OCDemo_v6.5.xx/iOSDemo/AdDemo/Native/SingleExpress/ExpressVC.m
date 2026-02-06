@@ -25,7 +25,7 @@
 // Placement ID
 
 // Third-party ad platform with native template rendering
-#define Native_Express_PlacementID @"n67ee1208bb52d"
+#define Native_Express_PlacementID @"n68d3c3aeb4805"
 
 // SDK rendering - actual third-party ad is self-rendered placement
 //#define Native_Express_PlacementID @"n67ff515ba1460"

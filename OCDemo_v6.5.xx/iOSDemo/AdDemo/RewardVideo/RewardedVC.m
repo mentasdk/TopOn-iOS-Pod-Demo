@@ -18,7 +18,7 @@
 @implementation RewardedVC
 
 //Placement ID
-#define RewardedPlacementID @"n67eced86831a9"
+#define RewardedPlacementID @"n68d3c11621229"
 
 //Scene ID, optional, can be generated in dashboard. Pass empty string if none
 #define RewardedSceneID @""

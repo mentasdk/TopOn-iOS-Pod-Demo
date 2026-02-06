@@ -20,7 +20,7 @@
 @implementation SplashVC
 
 // Placement ID
-#define SplashPlacementID @"n67eb688a3eeea"
+#define SplashPlacementID @"n68d3697c6f7d0"
 
 // Scene ID, optional, can be generated in the dashboard. If not available, pass an empty string
 #define SplashSceneID @""

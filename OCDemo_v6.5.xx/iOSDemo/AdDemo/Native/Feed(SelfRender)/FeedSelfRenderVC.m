@@ -26,7 +26,7 @@
 @implementation FeedSelfRenderVC
 
 // Placement ID
-#define Feed_Native_SelfRender_PlacementID @"n67eceed5a282d"
+#define Feed_Native_SelfRender_PlacementID @"n68d3c3db5818f"
 
 // Scene ID, optional, can be generated in the dashboard. Pass empty string if not available
 #define Feed_Native_SelfRender_SceneID @""
