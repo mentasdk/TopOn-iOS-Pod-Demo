@@ -1,0 +1,16 @@
+//
+//  ATMentaBannerDelegate.h
+//  ATMentaGlobalAdapter
+//
+//  Created by vlion on 2026/2/2.
+//
+
+#import <Foundation/Foundation.h>
+#import "ATMentaAdapterCommonHeader.h"
+
+@interface ATMentaBannerDelegate : NSObject<MentaMediationBannerDelegate>
+
+@property (nonatomic, strong, nonnull) ATBannerAdStatusBridge *adStatusBridge;
+
+@end
+ 
