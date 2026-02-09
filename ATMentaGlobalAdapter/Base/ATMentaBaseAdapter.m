@@ -15,16 +15,16 @@
 }
 
 #pragma mark - tools
-+ (NSMutableDictionary *)getC2SInfo:(NSInteger)ecpm {
++ (NSMutableDictionary *)getC2SInfo:(double)ecpm {
     NSMutableDictionary *infoDic = [NSMutableDictionary dictionary];
     
-    NSString *priceStr = [NSString stringWithFormat:@"%ld", ecpm];
+    NSString *priceStr = [NSString stringWithFormat:@"%f", ecpm];
     if ([priceStr doubleValue] < 0) {
         priceStr = @"0";
     }
     
     [infoDic AT_setDictValue:priceStr key:ATAdSendC2SBidPriceKey];
-    [infoDic AT_setDictValue:@(ATBiddingCurrencyTypeCNYCents) key:ATAdSendC2SCurrencyTypeKey];
+    [infoDic AT_setDictValue:@(ATBiddingCurrencyTypeUS) key:ATAdSendC2SCurrencyTypeKey];
 
     return infoDic;
 }

@@ -22,7 +22,7 @@
 // 广告素材渲染成功
 // 此时可以获取 ecpm
 - (void)menta_interstitialRenderSuccess:(MentaMediationInterstitial *)interstitial {
-    NSDictionary * extraDic = [ATMentaBaseAdapter getC2SInfo:interstitial.eCPM ? interstitial.eCPM.integerValue : 0];
+    NSDictionary * extraDic = [ATMentaBaseAdapter getC2SInfo:interstitial.eCPM ? interstitial.eCPM.doubleValue : 0];
     [self.adStatusBridge atOnInterstitialAdLoadedExtra:extraDic];
 }
 

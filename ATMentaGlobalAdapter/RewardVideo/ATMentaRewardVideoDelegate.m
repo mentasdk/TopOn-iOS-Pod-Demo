@@ -22,7 +22,7 @@
 // 广告素材渲染成功
 // 此时可以获取 ecpm
 - (void)menta_rewardVideoRenderSuccess:(MentaMediationRewardVideo *)rewardVideo {
-    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:rewardVideo.eCPM ? rewardVideo.eCPM.integerValue : 0];
+    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:rewardVideo.eCPM ? rewardVideo.eCPM.doubleValue : 0];
     [self.adStatusBridge atOnRewardedAdLoadedExtra:extraDic];
 }
 

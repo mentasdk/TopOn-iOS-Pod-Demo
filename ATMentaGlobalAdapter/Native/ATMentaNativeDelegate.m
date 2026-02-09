@@ -30,7 +30,7 @@
 // 广告素材渲染成功
 // 此时可以获取 ecpm
 - (void)menta_nativeExpressAdRenderSuccess:(MentaMediationNativeExpress *)nativeExpress nativeExpressView:(UIView *)nativeExpressView {
-    [self _expressRenderingFeedAds:@[nativeExpressView] price:(nativeExpress.eCPM ? nativeExpress.eCPM.integerValue : 0)];
+    [self _expressRenderingFeedAds:@[nativeExpressView] price:(nativeExpress.eCPM ? nativeExpress.eCPM.doubleValue : 0)];
 }
 
 // 广告素材渲染失败
@@ -81,7 +81,7 @@
 
 - (void)_selfRenderingFeedAds:(NSArray <MentaMediationNativeSelfRenderModel *> *)feedAds {
     NSMutableArray *offerArray = [NSMutableArray array];
-    NSDictionary *infoDic = [ATMentaBaseAdapter getC2SInfo:(feedAds.firstObject.eCPM ? feedAds.firstObject.eCPM.integerValue : 0)];
+    NSDictionary *infoDic = [ATMentaBaseAdapter getC2SInfo:(feedAds.firstObject.eCPM ? feedAds.firstObject.eCPM.doubleValue : 0)];
     
     [feedAds enumerateObjectsUsingBlock:^(MentaMediationNativeSelfRenderModel * _Nonnull obj, NSUInteger idx, BOOL * _Nonnull stop) {
         ATMentaNativeObject *nativeObject = [[ATMentaNativeObject alloc] init];
@@ -130,7 +130,7 @@
     [self.adStatusBridge atOnNativeAdLoadedArray:offerArray adExtra:infoDic];
 }
 
-- (void)_expressRenderingFeedAds:(NSArray<UIView *> *)feedAds price:(NSInteger)price {
+- (void)_expressRenderingFeedAds:(NSArray<UIView *> *)feedAds price:(double)price {
     NSMutableArray *offerArray = [NSMutableArray array];
     NSDictionary *infoDic = [ATMentaBaseAdapter getC2SInfo:price];
     

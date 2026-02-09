@@ -22,7 +22,7 @@
 // 广告素材渲染成功
 // 此时可以获取 ecpm
 - (void)menta_bannerAdRenderSuccess:(MentaMediationBanner *)banner bannerAdView:(UIView *)bannerAdView {
-    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:banner.eCPM ? banner.eCPM.integerValue : 0];
+    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:banner.eCPM ? banner.eCPM.doubleValue : 0];
     [self.adStatusBridge atOnBannerAdLoadedWithView:banner.bannerAdView adExtra:extraDic];
 }
 

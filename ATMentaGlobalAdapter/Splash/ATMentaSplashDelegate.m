@@ -23,7 +23,7 @@
 // 广告素材渲染成功
 // 此时可以获取 ecpm
 - (void)menta_splashAdRenderSuccess:(MentaMediationSplash *)splash {
-    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:splash.eCPM ? splash.eCPM.integerValue : 0];
+    NSDictionary *extraDic = [ATMentaBaseAdapter getC2SInfo:splash.eCPM ? splash.eCPM.doubleValue : 0];
     [self.adStatusBridge atOnSplashAdLoadedExtra:extraDic];
 }
 
