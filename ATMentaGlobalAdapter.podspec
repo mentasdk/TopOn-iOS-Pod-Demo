@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'ATMentaGlobalAdapter'
-    s.version          = '1.1.0'
+    s.version          = '1.1.1'
     s.summary          = 'ATMentaGlobalAdapter.'
     s.description      = 'This is the ATMentaGlobalAdapter. Please proceed to https://www.mentamob.com for more information.'
     s.homepage         = 'https://www.mentamob.com/'
