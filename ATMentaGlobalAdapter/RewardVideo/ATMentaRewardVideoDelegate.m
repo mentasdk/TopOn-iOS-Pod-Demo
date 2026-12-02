@@ -71,4 +71,19 @@
     [self.adStatusBridge atOnAdClosed:nil];
 }
 
+// 激励视频播放暂停
+- (void)menta_rewardVideoPlayPaused:(nonnull MentaMediationRewardVideo *)rewardVideo {
+    
+}
+
+// 激励视频播放恢复
+- (void)menta_rewardVideoPlayResumed:(nonnull MentaMediationRewardVideo *)rewardVideo {
+    
+}
+
+// 激励视频播放开始
+- (void)menta_rewardVideoPlayStarted:(nonnull MentaMediationRewardVideo *)rewardVideo {
+    [self.adStatusBridge atOnAdVideoStart:nil];
+}
+
 @end
