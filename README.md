@@ -8,7 +8,7 @@
 source 'https://github.com/mentasdk/menta-specs.git'
 source 'https://cdn.cocoapods.org/'
 
-pod 'ATMentaGlobalAdapter', '1.1.3'
+pod 'ATMentaGlobalAdapter', '1.1.4'
 ```
 
 如果同时使用大于公共库最后版本的 Menta Global 组件，也需要引用上述私有源：`MentaBaseGlobal` > 1.0.38，`MentaMediationGlobal` > 1.0.35，`MentaVlionGlobal` > 1.0.36，`MentaVlionGlobalAdapter` > 1.0.35。
